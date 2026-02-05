@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Wheel Wizard
+Comment=Mario Kart Wii Mod Manager and Retro Rewind Auto Updater
+Exec=wheel-wizard
+Icon=wheel-wizard
+Terminal=false
+Type=Application
+Categories=Game;
+StartupWMClass=WheelWizard
